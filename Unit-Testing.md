@@ -11,3 +11,6 @@ $gradlew tasks
 $gradlew testDebugUnitTest
 
 โดยจะแสดงเป็น Report
+
+Monkey Test
+$ adb shell monkey -p cc.somkiat.basicunittesting -s 500
